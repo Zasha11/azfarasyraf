@@ -3,7 +3,7 @@ export const Hero = () => {
     <section className="relative min-h-screen flex items-center overflow-hidden">
          {/*Bg*/}
 
-        <div>
+        <div className="absolute inset-0">
             <img src ="/LNDSCPBG.png" 
             alt="Background" 
             className="w-full h-full object-cover opacity-40"
@@ -20,7 +20,7 @@ export const Hero = () => {
                         backgroundColor: "#426a98",
                         top: `${Math.random() * 100}%`,
                         left: `${Math.random() * 100}%`,
-                        animation: `slow=drift ${15 + Math.random() * 20}s ease-in-out infinite`,
+                        animation: `slow-drift ${15 + Math.random() * 20}s ease-in-out infinite`,
                         animationDelay: `${Math.random() * 5}s`,
                     }}
                 />
@@ -32,9 +32,15 @@ export const Hero = () => {
             <div>
                 {/*Left Side Column - Text Content */}
                 <div>
-                    <div>
-                        <span className="w-2 h-2 bg-primary rounded-full">Computer Scientist . IoT Major . </span>
-                        <span className="w-2 h-2 bg-primary rounded-full">Social Media Co Major in Mass Communication</span>
+                    <div className = "animate-fade-in">
+                        <span>
+                            <span className="w-2 h-2 bg-primary rounded-full">
+                                Computer Scientist ・ IoT Major 
+                            </span>
+                            <span className="w-2 h-2 bg-primary rounded-full">
+                                Social Media Co Major ・ Mass Communication
+                            </span>
+                        </span>
                     </div>
                 </div>
                 {/*Right Side Column - Image Content */}
