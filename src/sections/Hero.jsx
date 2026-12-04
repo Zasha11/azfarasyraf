@@ -28,19 +28,37 @@ export const Hero = () => {
         </div>
 
         {/*Content*/}
-        <div>
-            <div>
+        <div className = "container mx-auto px-6 pt-32 pb-20 relative z-10">
+            <div className = "grid lg:grid-cols-2 gap-12 items-center">
                 {/*Left Side Column - Text Content */}
-                <div>
+                <div className = "space-y-8">
                     <div className = "animate-fade-in">
-                        <span>
-                            <span className="w-2 h-2 bg-primary rounded-full">
-                                Computer Scientist ・ IoT Major 
-                            </span>
-                            <span className="w-2 h-2 bg-primary rounded-full">
-                                Social Media Co Major ・ Mass Communication
-                            </span>
+                        <span className = "inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
+                            <span className="w-2 h-2 bg-primary rounded-full animate-pulse"/>
+                                Computer Science ・ IoT Major                  
                         </span>
+                    </div>
+
+                    {/*Headline*/}
+                    <div className = "space-y-4">
+                        <h1 className = "text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100ms">
+                            I LOVE <span className = "text-primary glow-text"> COMPUTAHS</span>
+                            <br/>
+                                Passion for Technology
+                            <br/>
+                            <span className = " font-serif italic font-normal text- text-white">
+                                <p className="text-sm text-muted-foreground max-w-lg animate-fade-in">
+                                    "本当に強くなりたいんなら周りを気にすんな" - 埼玉
+                                </p>
+                            </span>
+                        </h1>
+                        <p className = "text-lg text-muted-foreground max-w-lg animate-fade-in text-justify animation-delay-800">
+                            Hey, I'm Azfar - some people call me by my online alias Zasha. I'm a Computer Science
+                            graduate majoring in IoT and co-majoring in Social Media - Mass Communications major. I have experience in many
+                            programming languages and frameworks, which includes Python, C#, Ruby, Kotlin, JavaScript, Laravel, React/Vite React, Next Jsand Node.js. 
+                            I have a strong passion for technology and innovation, and I am always eager to learn and explore new ideas. 
+                            My interests also extend to cars, motorcycles, music, anime, and movies, which fuel my creativity and inspiration in my work.
+                        </p>
                     </div>
                 </div>
                 {/*Right Side Column - Image Content */}
