@@ -1,3 +1,14 @@
+import { Button } from "@/components/Button";
+import { 
+    ArrowRight,
+    Download,
+} from "lucide-react";
+import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
+
+
+
+
+
 export const Hero = () => {
     return (
     <section className="relative min-h-screen flex items-center overflow-hidden">
@@ -59,6 +70,17 @@ export const Hero = () => {
                             I have a strong passion for technology and innovation, and I am always eager to learn and explore new ideas. 
                             My interests also extend to cars, motorcycles, music, anime, and movies, which fuel my creativity and inspiration in my work.
                         </p>
+                    </div>
+
+                    {/*CTA Buttons*/}
+                    <div className = "flex flex-wrap gap-4 animate-fade-in animation-delay-300">
+                        <Button size="lg"> 
+                            Contact Me <ArrowRight className = "w-5 h-5"/>
+                        </Button>
+                        <AnimatedBorderButton>
+                            <Download className="w-5 h-5" />
+                            Download CV
+                        </AnimatedBorderButton>
                     </div>
                 </div>
                 {/*Right Side Column - Image Content */}
