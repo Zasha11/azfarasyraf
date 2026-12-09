@@ -3,6 +3,12 @@ import {
     ArrowRight,
     Download,
 } from "lucide-react";
+import {
+    FaGithub as Github,
+    FaInstagram as Instagram,
+    FaLinkedin as LinkedIn,
+    FaTiktok as TikTok,
+} from "react-icons/fa6";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 
@@ -82,6 +88,24 @@ export const Hero = () => {
                             Download CV
                         </AnimatedBorderButton>
                     </div>
+
+                    {/*Social Media Links*/}
+                    <div className = "flex items-center gap-4 animate-fade-in animation-delay-500">
+                        <span className = "text-sm text-muted-foreground">Follow: </span>
+                        {[
+                            { icon: Github, href: "#" },
+                            { icon: LinkedIn, href: "#" },
+                            { icon: Instagram, href: "#" },
+                            { icon: TikTok, href: "#" },
+
+                        ].map((social, idx) => (
+                            <a key = {idx} href = {social.href}>
+                                {<social.icon/>}
+                            </a>
+                        ))}
+                        
+                    </div>
+                    
                 </div>
                 {/*Right Side Column - Image Content */}
             </div>
