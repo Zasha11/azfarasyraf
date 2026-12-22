@@ -125,10 +125,10 @@ export const Hero = () => {
                             />
 
                             {/* Floating Badge */}
-                            <div>
+                            <div className = "absolute -bottom-4 -right-4 glass rounded-xl px-4 py-3 animate-float">
                                 <div>
                                    <div />
-                                   <span>Available</span> 
+                                   <span>Available for work</span> 
                                 </div>
                             </div>
                             {/*Stats Badge*/}
