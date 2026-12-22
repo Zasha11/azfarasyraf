@@ -99,8 +99,11 @@ export const Hero = () => {
                             { icon: TikTok, href: "#" },
 
                         ].map((social, idx) => (
-                            <a key = {idx} href = {social.href}>
-                                {<social.icon/>}
+                            <a key = {idx} 
+                            href = {social.href}
+                            className = "p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300"
+                            >
+                                {<social.icon className = "w-5 h-5"/>}
                             </a>
                         ))}
                         
@@ -108,6 +111,32 @@ export const Hero = () => {
                     
                 </div>
                 {/*Right Side Column - Image Content */}
+                <div className = "relative animate-fade-in animation-delay-300">
+                    {/*Proflie Image*/}
+                    <div className = "relative max-w-md mx-auto">
+                        <div
+                        className = "absolute inset-0 rounded-3xl bg-radient-to-br from-primary/30 via bg-transparent to-primary/10 blur-2xl animate-pulse"
+                        />
+                        <div className = "relative glass rounded-3xl p-2 glow-border ">
+                            <img 
+                            src = "/profile-photo.jpg" 
+                            alt = "Zasha" 
+                            className = "w-full aspect-[4/5] object-cover rounded-2xl"
+                            />
+
+                            {/* Floating Badge */}
+                            <div>
+                                <div>
+                                   <div />
+                                   <span>Available</span> 
+                                </div>
+                            </div>
+                            {/*Stats Badge*/}
+                        </div>
+                    </div>
+
+
+                </div>
             </div>
         </div>
 
