@@ -3,6 +3,9 @@
 // Set this to false after replacing all example projects, jobs, and quotes.
 export const showSampleContent = true;
 
+// Set to true when you're ready to display testimonials again.
+export const showTestimonials = false;
+
 export const profile = {
     name: "Azfar Asyraf",
     alias: "Zasha",
